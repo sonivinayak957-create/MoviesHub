@@ -1,0 +1,10 @@
+{
+  "name": "movieshub",
+  "version": "1.0.0",
+  "description": "MoviesHub swipe-based movie discovery platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}

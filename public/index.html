@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoviesHub - Swipe, Match & Watch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow"></div>
+    <main class="app-shell">
+      <header>
+        <h1>🎬 MoviesHub</h1>
+        <p class="tagline">Swipe right to save. Swipe left to skip. Match tastes with your crew.</p>
+      </header>
+
+      <section class="controls">
+        <div class="member-box">
+          <label for="memberName">Add member</label>
+          <div class="row">
+            <input id="memberName" type="text" placeholder="e.g. Alex" maxlength="20" />
+            <button id="addMemberBtn">+ Add</button>
+          </div>
+        </div>
+
+        <div class="member-box">
+          <label for="activeMember">Active swiper</label>
+          <select id="activeMember"></select>
+        </div>
+      </section>
+
+      <section class="movie-board">
+        <div id="movieDeck" class="movie-deck"></div>
+        <div class="actions">
+          <button id="skipBtn" class="ghost">⬅ Skip</button>
+          <button id="saveBtn">Save ➡</button>
+        </div>
+        <p id="sourceLabel" class="source-label"></p>
+      </section>
+
+      <section class="lists-grid">
+        <article>
+          <h2>💾 Watchlist</h2>
+          <ul id="watchlist"></ul>
+        </article>
+
+        <article>
+          <h2>🤝 Common Picks</h2>
+          <ul id="matches"></ul>
+        </article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
